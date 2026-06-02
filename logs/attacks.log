@@ -1,0 +1,27 @@
+[2026-06-02 09:55:07] 
+SUSPICIOUS ACTIVITY detected
+
+Source : wlan0
+Target : managed-mode
+BSSID  : Connection lost or deauthenticated
+Packets: 3
+Level  : 1
+
+[2026-06-02 09:59:55] 
+SUSPICIOUS ACTIVITY detected
+
+Source : wlan0
+Target : managed-mode
+BSSID  : Connection lost or deauthenticated
+Packets: 3
+Level  : 1
+
+[2026-06-02 10:06:54] 
+SUSPICIOUS ACTIVITY detected
+
+Source : wlan0
+Target : managed-mode
+BSSID  : Connection lost or deauthenticated
+Packets: 3
+Level  : 1
+
